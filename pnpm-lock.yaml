@@ -73,8 +73,8 @@ importers:
   packages/core:
     dependencies:
       '@concordium/web-sdk':
-        specifier: ^12.0.2
-        version: 12.0.2(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)
+        specifier: ^12.1.0
+        version: 12.1.0(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)
       '@x402/concordium':
         specifier: ^2.31.0
         version: 2.31.0(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)
@@ -125,12 +125,12 @@ packages:
     resolution: {integrity: sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==}
     engines: {node: '>=18'}
 
-  '@concordium/rust-bindings@4.0.1':
-    resolution: {integrity: sha512-poJUD5qFh57wenTUKP93gL4YLSzsfnznniRgEY7OaUwa2drkLyAw+SQO0Ou7THwz8elT7pXB4bLKvIm+J+4RpA==}
+  '@concordium/rust-bindings@4.1.0':
+    resolution: {integrity: sha512-3rblON3fFq01/qFtBcDnBMaQF9h1nHy5a/a/t5UfXM63mHBvhWEqN3xj6Lcd89NpwsKTnLnxJs5XOvT0+56EKA==}
     engines: {node: '>=16'}
 
-  '@concordium/web-sdk@12.0.2':
-    resolution: {integrity: sha512-GyB4WQQKnNq/VOCQaVbLBHPFoszvU17Klqj5mbpGkvrdSDvny5J/VosWtr2LHAHo7OrDRBDzRtAobuzglay86Q==}
+  '@concordium/web-sdk@12.1.0':
+    resolution: {integrity: sha512-DPmGopxE5f1DfBMP4OBrsWpmfsfq38C+71+gslAbFnDuQv2JcJG+38ig21deO7EDfnjn59nfupcewTJhOnbVLA==}
     engines: {node: '>=16'}
     peerDependencies:
       '@protobuf-ts/runtime-rpc': ^2.8.2
@@ -878,8 +878,8 @@ packages:
   '@tailwindcss/postcss@4.3.5':
     resolution: {integrity: sha512-FAV37Tlx9wBiT/hkfgVD0Q6CWsP2oUX3lf28nrfjW8+ksILjnpuFulUqWDfNR4/ZiEHHDRBX8DUTzD1Rys687A==}
 
-  '@tybys/wasm-util@0.10.4':
-    resolution: {integrity: sha512-W3c4gRigFS0T/Ma4qIYF3GDAc5AQdHb1yL5znJT1Zv1YaD9Kitx656wBjvr19qbiosmZT8lWDM5BEMynUqX65A==}
+  '@tybys/wasm-util@0.10.5':
+    resolution: {integrity: sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==}
 
   '@types/big.js@6.2.2':
     resolution: {integrity: sha512-e2cOW9YlVzFY2iScnGBBkplKsrn2CsObHQ2Hiw4V1sSyiGbgWL8IyqE3zFi1Pt5o1pdAtYkDAIsF3KKUPjdzaA==}
@@ -1522,6 +1522,10 @@ packages:
     resolution: {integrity: sha512-RVHEU9/Pp1Fnjr/MpAJsZoADukCKhfIi15OunEYiGktIkYLkPVvC1sioWolGDS7XByMTx9m/IGbro0Js13zhnQ==}
     engines: {node: ^10 || ^12 || >=14}
 
+  postcss@8.5.34:
+    resolution: {integrity: sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==}
+    engines: {node: ^10 || ^12 || >=14}
+
   prelude-ls@1.2.1:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
@@ -1592,6 +1596,10 @@ packages:
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
+
+  source-map-js@1.2.4:
+    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
+    engines: {node: '>=6.0.0'}
 
   std-env@4.3.0:
     resolution: {integrity: sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==}
@@ -1829,11 +1837,11 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@concordium/rust-bindings@4.0.1': {}
+  '@concordium/rust-bindings@4.1.0': {}
 
-  '@concordium/web-sdk@12.0.2(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)':
+  '@concordium/web-sdk@12.1.0(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)':
     dependencies:
-      '@concordium/rust-bindings': 4.0.1
+      '@concordium/rust-bindings': 4.1.0
       '@grpc/grpc-js': 1.14.7
       '@noble/ed25519': 2.3.0
       '@noble/hashes': 1.8.0
@@ -2160,7 +2168,7 @@ snapshots:
     dependencies:
       '@emnapi/core': 2.0.0-beta.2
       '@emnapi/runtime': 2.0.0-beta.2
-      '@tybys/wasm-util': 0.10.4
+      '@tybys/wasm-util': 0.10.5
     optional: true
 
   '@next/env@16.4.6': {}
@@ -2366,7 +2374,7 @@ snapshots:
       postcss: 8.5.33
       tailwindcss: 4.3.5
 
-  '@tybys/wasm-util@0.10.4':
+  '@tybys/wasm-util@0.10.5':
     dependencies:
       tslib: 2.9.1
     optional: true
@@ -2518,7 +2526,7 @@ snapshots:
 
   '@x402/concordium@2.31.0(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)':
     dependencies:
-      '@concordium/web-sdk': 12.0.2(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)
+      '@concordium/web-sdk': 12.1.0(@protobuf-ts/runtime-rpc@2.11.1)(cbor2@1.12.0)
       '@x402/core': 2.31.0
     transitivePeerDependencies:
       - '@protobuf-ts/runtime-rpc'
@@ -3012,6 +3020,12 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
+  postcss@8.5.34:
+    dependencies:
+      nanoid: 3.3.20
+      picocolors: 1.1.1
+      source-map-js: 1.2.4
+
   prelude-ls@1.2.1: {}
 
   prettier@3.10.1: {}
@@ -3113,6 +3127,8 @@ snapshots:
 
   source-map-js@1.2.2: {}
 
+  source-map-js@1.2.4: {}
+
   std-env@4.3.0: {}
 
   string-width@4.2.3:
@@ -3192,7 +3208,7 @@ snapshots:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
-      postcss: 8.5.33
+      postcss: 8.5.34
       rolldown: 1.2.19
       tinyglobby: 0.2.17
     optionalDependencies:
