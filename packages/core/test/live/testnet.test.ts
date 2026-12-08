@@ -25,11 +25,9 @@ describe("live Concordium testnet", () => {
     expect((await decide(a.badge, a.payTo)).verdict).toBe("ALLOW");
   });
 
-  it("refuses a registered agent whose card carries no badge", async () => {
-    const a = DEMO_AGENTS.noBadge;
-    expect((await decide(a.badge, a.payTo)).failed.map((f) => f.id)).toContain(
-      "card.self_reference",
-    );
+  it("refuses an agent its owner has revoked", async () => {
+    const a = DEMO_AGENTS.revoked;
+    expect((await decide(a.badge, a.payTo)).failed.map((f) => f.id)).toContain("badge.active");
   });
 
   it("refuses an agent whose card no longer matches its on-chain hash", async () => {

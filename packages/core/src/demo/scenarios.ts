@@ -21,10 +21,11 @@ export interface DemoAgent {
 }
 
 export type ScenarioId =
-  "verified" | "impersonator" | "noBadge" | "brokenCard" | "unregistered" | "overBudget";
+  "verified" | "impersonator" | "revoked" | "brokenCard" | "unregistered" | "overBudget";
 
-const VERIFIED_BADGE = "JyP9X278CKWoNLAFg5kVr";
-const VERIFIED_WALLET = "2yR1ck8SshaDaK1QbjkRbafjoRtzSVJ1LSSyn23AdkWazZ4Rqh";
+// Token #1146: its Agent Card URL is pinned to a git commit, so the anchored hash stays stable.
+const VERIFIED_BADGE = "JyP9WBwwDBZxrqhuqHWPt";
+const VERIFIED_WALLET = "44khdNXk2yBn8PvJYFYNsKuZrV8oUvdHo23bL6dA7YyEYGkEF7";
 export const IMPERSONATOR_ACCOUNT = "3x7cPbKo4A7vbTpsdh2QQpzWwZmodeYP6ZEgaUQWG23BEAfGF6";
 
 export const DEMO_AGENTS: Readonly<Record<ScenarioId, DemoAgent>> = {
@@ -48,13 +49,13 @@ export const DEMO_AGENTS: Readonly<Record<ScenarioId, DemoAgent>> = {
     amount: "10000",
     expected: "DENY",
   },
-  noBadge: {
-    id: "noBadge",
-    title: "Registered, no badge",
+  revoked: {
+    id: "revoked",
+    title: "Revoked agent",
     story:
-      "An agent that exists in the registry, but whose Agent Card carries no Verified by Concordium badge.",
-    badge: "JyP9XD3wWaW5faY4pnwuS",
-    payTo: "3mC9tNFNDhTLJNjHHEdrjkqvcCDLDbff1ceA1b9xah9cfxeCKA",
+      "A real agent whose owner revoked it in the Agent Registry. Its badge string still parses, but the chain says it is no longer Active.",
+    badge: "JyP9XTHCcuz9TCdEivjxV",
+    payTo: "4j6RhVCWEG3GDQcwcgSQRxu7nmXSC4V834YrsVtudomCG6ueMH",
     amount: "10000",
     expected: "DENY",
   },

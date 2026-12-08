@@ -130,7 +130,7 @@ export function Demo({ scenarios }: { scenarios: ScenarioCard[] }) {
                 }}
                 placeholder={
                   k === "badge"
-                    ? "Badge, e.g. JyP9X278CKWoNLAFg5kVr"
+                    ? "Badge, e.g. JyP9WBwwDBZxrqhuqHWPt"
                     : k === "payTo"
                       ? "payTo account address"
                       : "amount (microCCD)"

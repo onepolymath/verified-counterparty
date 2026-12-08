@@ -193,7 +193,7 @@ Full model, assumptions and residual risks: [docs/THREAT_MODEL.md](docs/THREAT_M
 - **Concordium ID layer**: Identity Provider credential on the owner account.
 - **x402 with sponsored fees** (`@x402/concordium` exact scheme): the buyer never needs CCD for gas.
 
-CCDExplorer: [Agent Registry contract <12802,0>](https://ccdexplorer.io/testnet/instance/12802/0) · [verified demo seller's owner account](https://ccdexplorer.io/testnet/account/2yR1ck8SshaDaK1QbjkRbafjoRtzSVJ1LSSyn23AdkWazZ4Rqh)
+CCDExplorer: [Agent Registry contract <12802,0>](https://ccdexplorer.io/testnet/instance/12802/0) · [verified demo seller's owner account](https://ccdexplorer.io/testnet/account/44khdNXk2yBn8PvJYFYNsKuZrV8oUvdHo23bL6dA7YyEYGkEF7)
 
 ## Roadmap
 
